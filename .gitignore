@@ -1,0 +1,15 @@
+bin/
+server/data/
+server/log/
+server/vendor/
+web/node_modules/
+web/dist/
+dist-deploy/
+.tools/
+.DS_Store
+.idea/
+.vscode/
+*.log
+_legacy/
+*.tgz
+sc-*.json

@@ -1,0 +1,22 @@
+# gin-vue-admin 风格配置
+system:
+  env: local
+  addr: 8080
+  router-prefix: ""
+  use-multipoint: false
+  web-dir: web
+
+suricata:
+  lib-dir: /opt/sites/suricata/data/lib
+  log-dir: /opt/sites/suricata/data/log
+  image: jasonish/suricata:7.0
+  container: suricata
+  data-dir: /opt/sites/suricata/console-data
+
+zap:
+  level: info
+  format: console
+  prefix: "[suricata-console]"
+  director: log
+  show-line: true
+  log-in-console: true
