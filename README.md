@@ -6,7 +6,21 @@
 - 前端：`web/`（基于 Art Design Pro）
 - 适配：Linux 通用 NUMA/PCI 拓扑；Intel / AMD / **海光（Hygon）** IOMMU；欧拉 / 麒麟等发行版可用
 
-**仓库：** https://github.com/niezhicheng/suricata-console
+**仓库：** https://github.com/niezhicheng/suricata-console  
+**当前版本：** [v0.1.0](https://github.com/niezhicheng/suricata-console/releases/tag/v0.1.0)
+
+## 下载 Release
+
+从 [Releases](https://github.com/niezhicheng/suricata-console/releases) 获取构建产物：
+
+- `suricata-console-linux-amd64`：Linux amd64 后端二进制
+- `suricata-console-web-*.tar.gz`：前端静态资源（解压到 `WEB_DIR`）
+- `SHA256SUMS`：校验和
+
+```bash
+chmod +x suricata-console-linux-amd64
+./suricata-console-linux-amd64 version
+```
 
 ## 界面预览
 

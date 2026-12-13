@@ -5,6 +5,7 @@ server/vendor/
 web/node_modules/
 web/dist/
 dist-deploy/
+dist-release/
 .tools/
 .DS_Store
 .idea/
