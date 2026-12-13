@@ -1,24 +1,49 @@
 # Suricata Console
 
-Suricata 可视化管控台（开源向）：
+开源的 Suricata 可视化管控台：引擎启停、告警研判、规则管理、CPU / NUMA 亲和、DPDK 环境探测。
 
-- 后端：`server/`，按 **gin-vue-admin** 分层（Router → API → Service → Model）
-- 前端：`web/`，基于 **Art Design Pro** 二次开发
+- 后端：`server/`（Gin，Router → API → Service → Model）
+- 前端：`web/`（基于 Art Design Pro）
+- 适配：Linux 通用 NUMA/PCI 拓扑；Intel / AMD / **海光（Hygon）** IOMMU；欧拉 / 麒麟等发行版可用
+
+**仓库：** https://github.com/niezhicheng/suricata-console
+
+## 界面预览
+
+### 登录
+
+![登录](docs/screenshots/00-login.png)
+
+### 概览
+
+![概览](docs/screenshots/01-overview.png)
+
+### 引擎（采集口 / NUMA / 绑核）
+
+![引擎](docs/screenshots/02-engine.png)
+
+### 引擎（DPDK 环境）
+
+![DPDK](docs/screenshots/02b-engine-dpdk.png)
+
+### 告警研判
+
+![告警](docs/screenshots/03-alerts.png)
+
+### 规则管理
+
+![规则](docs/screenshots/04-rules.png)
+
+### 引擎日志
+
+![日志](docs/screenshots/05-logs.png)
 
 ## 目录
 
 ```text
-server/
-  api/v1/          # 入参校验、调 service、统一响应
-  service/         # 业务逻辑（Docker Suricata / eve / 研判）
-  model/           # 结构体
-  router/          # 路由分组
-  initialize/      # viper/zap/router/suricata 初始化
-  middleware/
-  global/
-  core/
-  config.yaml
-web/               # Art Design Pro
+server/          # Gin 后端
+web/             # Art Design Pro 前端
+docs/screenshots # README 截图
 ```
 
 ## 本地开发
@@ -40,18 +65,17 @@ pnpm dev
 # 默认 :3006，/api 代理到 127.0.0.1:8888
 ```
 
-默认登录任意账号即可（一期简化鉴权），例如 `admin` / `admin`。
+默认登录：`Super` / `123456`（一期简化鉴权）。
 
 ## 已接能力
 
-- 概览：告警趋势、级别统计、热门规则
-- 引擎启停（Docker + AF_PACKET IDS）与测试流量
-- 告警列表 / 搜索 / 详情备注 / 研判（误报、已处理）
-- 规则集更新、规则列表搜索、按 SID 启停（threshold suppress）
+- 概览：告警趋势、级别统计、热门规则、实例状态
+- 引擎：AF_PACKET / DPDK、IDS / IPS、采集口 / 阻断口
+- **网卡 ↔ PCI ↔ NUMA ↔ CPU** 拓扑展示，按 NUMA 推荐绑核
+- DPDK：巨页、GRUB（含海光 `amd_iommu`）、vfio 绑卡
+- 告警列表 / 搜索 / 误报与已处理研判
+- 规则集更新、导入、按 SID 启停
 - 引擎日志查看
-- Art Design Pro 布局 / 主题 / 登录骨架
-
-后续：IPS 阻断策略、多探针。
 
 ## License
 
