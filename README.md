@@ -98,6 +98,14 @@ Default login: `Super` / `123456` (simplified auth for v0.1).
 - Rule update / import / enable-disable by SID
 - Engine logs
 
+## Contact
+
+Questions about deploy / Hygon / openEuler / Kylin / dual-socket NUMA / DPDK — add WeChat (say you’re from Suricata Console):
+
+<img src="docs/contact/wechat-qr.jpg" alt="WeChat QR code" width="240" />
+
+Outreach drafts: [`docs/articles/`](docs/articles/).
+
 ## License
 
 - Project code: Apache-2.0

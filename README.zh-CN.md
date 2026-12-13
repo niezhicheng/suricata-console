@@ -94,6 +94,14 @@ pnpm dev
 - 规则集更新、导入、按 SID 启停
 - 引擎日志查看
 
+## 联系作者
+
+部署 / 海光·欧拉·麒麟 / 双路 NUMA / DPDK 问题，欢迎加微信交流（注明来意：Suricata Console）：
+
+<img src="docs/contact/wechat-qr.jpg" alt="微信二维码" width="240" />
+
+获客发帖草稿见 [`docs/articles/`](docs/articles/)。
+
 ## License
 
 - 本仓库业务代码：Apache-2.0
