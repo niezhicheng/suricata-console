@@ -100,7 +100,8 @@ pnpm dev
 
 <img src="docs/contact/wechat-qr.jpg" alt="微信二维码" width="240" />
 
-获客发帖草稿见 [`docs/articles/`](docs/articles/)。
+获客发帖草稿见 [`docs/articles/`](docs/articles/)。  
+宣传视频文案与上传说明见 [`docs/videos/upload-copy.md`](docs/videos/upload-copy.md)（mp4 在 [Release v0.1.0](https://github.com/niezhicheng/suricata-console/releases/tag/v0.1.0) 附件）。
 
 ## License
 

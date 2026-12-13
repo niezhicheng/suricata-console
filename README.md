@@ -104,7 +104,8 @@ Questions about deploy / Hygon / openEuler / Kylin / dual-socket NUMA / DPDK —
 
 <img src="docs/contact/wechat-qr.jpg" alt="WeChat QR code" width="240" />
 
-Outreach drafts: [`docs/articles/`](docs/articles/).
+Outreach drafts: [`docs/articles/`](docs/articles/).  
+Promo video upload notes: [`docs/videos/upload-copy.md`](docs/videos/upload-copy.md) (MP4s attached on [Release v0.1.0](https://github.com/niezhicheng/suricata-console/releases/tag/v0.1.0)).
 
 ## License
 

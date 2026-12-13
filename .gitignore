@@ -6,6 +6,8 @@ web/node_modules/
 web/dist/
 dist-deploy/
 dist-release/
+docs/videos/*.mp4
+docs/videos/_tmp/
 .tools/
 .DS_Store
 .idea/
